@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "0.2.19",
+  "version": "0.2.20",
   "platform": "windows-x86_64",
   "installation": "inno-per-user",
-  "notes": "# TextLift 0.2.19\r\n\r\n- 新增可选开机自启动，默认关闭。在设置中勾选并保存后，登录 Windows 时自动驻留托盘；取消勾选并保存即可关闭。\r\n- 启动和保存时检查快捷键冲突，弹窗显示冲突的动作名称、具体键位及修改入口，方便及时更换或清除。\r\n- 支持一起修复动作菜单和动作快捷键的冲突，修正首次启动时误报“原快捷键恢复失败”的提示。\r\n",
-  "release_url": "https://github.com/k0ngss/textlift-releases/releases/tag/v0.2.19",
-  "download_url": "https://github.com/k0ngss/textlift-releases/releases/download/v0.2.19/TextLift-Setup-x64.exe",
-  "size": 2559223,
-  "sha256": "c8bece520fc11d09bf5f87390e94773ecbeb830a4ff59396c9b89f305ebb6f58"
+  "notes": "# TextLift 0.2.20\r\n\r\n- 结果卡片新增“对照原文”和“复制”。可边对照边编辑，窄屏自动上下排列。重新生成失败时保留上次编辑的结果。\r\n- 动作菜单支持按名称或快捷键搜索。用方向键选择、Enter 确认，Esc 先清空搜索再关闭菜单。\r\n- 设置和动作管理支持 Ctrl+S 保存。小屏幕和高缩放下布局更紧凑，长错误提示可以滚动查看。\r\n- 改进中文输入法候选词和 Esc 的处理，避免切换到其他应用后误拦按键。升级恢复时，即使只有原文也能取回。\r\n",
+  "release_url": "https://github.com/k0ngss/textlift-releases/releases/tag/v0.2.20",
+  "download_url": "https://github.com/k0ngss/textlift-releases/releases/download/v0.2.20/TextLift-Setup-x64.exe",
+  "size": 2568753,
+  "sha256": "613e737406eceae6e1a2ed15aea1da151d0b540d070002c41d012f037f78c77b"
 }
